@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nougat Repo — Android 通知抽屉 for iOS 15</title>
+<style>
+  :root { color-scheme: dark; --bg:#0d1117; --card:#161b22; --line:#30363d; --fg:#e6edf3; --dim:#8b949e; --accent:#3ddc84; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  img.header { width:100%; border-radius:14px; border:1px solid var(--line); display:block; }
+  h1 { font-size:28px; margin:24px 0 8px; }
+  h2 { font-size:18px; margin:32px 0 10px; }
+  p { color:var(--dim); margin:8px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-top:16px; }
+  code, .url { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14px; }
+  .url { display:block; background:#0b0f14; border:1px dashed var(--line); border-radius:10px; padding:12px; color:var(--accent); word-break:break-all; }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+  a.btn { display:inline-block; padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:600; font-size:14px; }
+  a.primary { background:var(--accent); color:#08130c; }
+  a.ghost { border:1px solid var(--line); color:var(--fg); }
+  ul { color:var(--dim); padding-left:20px; }
+  li { margin:6px 0; }
+  .tag { display:inline-block; font-size:12px; padding:2px 8px; border:1px solid var(--line); border-radius:99px; color:var(--dim); margin-right:6px; }
+  footer { margin-top:40px; color:#6e7681; font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="header" src="header.png" alt="Nougat">
+  <h1>Nougat — Android 通知抽屉</h1>
+  <p>把 Android 7 的通知抽屉 / 快捷设置 1:1 搬到 iOS 15。基于 <a style="color:var(--accent)" href="https://github.com/Shade-Zepheri/Nougat">Shade-Zepheri/Nougat</a> 移植。</p>
+  <p><span class="tag">iOS 15+</span><span class="tag">rootful / rootless</span><span class="tag">arm64</span><span class="tag">实测 iOS 15.8.4</span></p>
+
+  <div class="card">
+    <h2 style="margin-top:0">在 Sileo 中添加</h2>
+    <span class="url">https://nanoturtle1145.github.io/nougat-repo/</span>
+    <div class="btns">
+      <a class="btn primary" href="sileo://source/https://nanoturtle1145.github.io/nougat-repo/">在 Sileo 中打开</a>
+      <a class="btn ghost" href="zbra://sources/add/https://nanoturtle1145.github.io/nougat-repo/">Zebra</a>
+      <a class="btn ghost" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://nanoturtle1145.github.io/nougat-repo/">Cydia</a>
+    </div>
+    <p style="margin-top:14px;font-size:13px">手动添加：Sileo → 源 → 右上角 + → 粘贴上面的地址 → 添加。</p>
+  </div>
+
+  <h2>安装前</h2>
+  <ul>
+    <li>系统：iOS 15.0 – 15.8（mobilesubstrate 或 ellekit 任一即可）</li>
+    <li><b>Cephei</b>（ws.hbang.common）—— 只影响设置面板</li>
+    <li><b>Flipswitch 可选</b>：没装时快捷开关只显示、点击无动作</li>
+  </ul>
+
+  <h2>特性</h2>
+  <ul>
+    <li>顶部中间下拉：第一段露出快捷开关，继续下拉展开全屏</li>
+    <li>通知列表（与系统通知中心各一份）、媒体控制、亮度条、电量与状态栏模块</li>
+    <li>Nexus / Pixel / Oreo 三套主题，13 个快捷开关</li>
+    <li>锁屏可下拉；点空白 / Home 键 / 息屏 / 开 Siri 自动收起</li>
+  </ul>
+
+  <footer>
+    维护：<a style="color:var(--dim)" href="https://github.com/NanoTurtle1145">NanoTurtle1145</a> ·
+    <a style="color:var(--dim)" href="https://github.com/NanoTurtle1145/nougat-repo">仓库源码</a> ·
+    原项目作者 Shade Zepheri（Apache-2.0 + Commons Clause）
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+Origin: NanoTurtle's Jailbreak Repo
+Label: NanoTurtle
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Nougat (Android notification shade) for iOS 15
+Date: Sat, 12 Dec 2026 05:34:24 UTC
+MD5Sum:
+ 19465fbd6f203da3445faea4b8909408 1445 Packages
+ 666824e05c7105fd6c6eb03ae668d9a7 570 Packages.gz
+SHA256:
+ 8c4756c5a9197284a1d15fcf5669607f15a10266501020a48a70842ab3e0e589 1445 Packages
+ 4a1cc32426a0216a26264fd577df874326f972ee75b009feee991bc53a70bef4 570 Packages.gz

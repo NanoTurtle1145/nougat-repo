@@ -1,35 +1,35 @@
 Package: com.shade.nougat
 Name: Nougat
-Version: 1.4.2
+Version: 1.4.3
 Architecture: iphoneos-arm
 Description: Android NC for iOS (iOS 15 port)
 Section: Tweaks
 Maintainer: Shade Zepheri <ziroalpha@gmail.com>
 Author: Shade Zepheri <ziroalpha@gmail.com>
 Depends: firmware (>= 15.0), preferenceloader, ws.hbang.common (>= 1.16), mobilesubstrate | ellekit
-Installed-Size: 6744
+Installed-Size: 6748
 Tag: compatible_min::ios15
-Filename: debs/com.shade.nougat_1.4.2_iphoneos-arm.deb
-Size: 790396
-MD5sum: a9637aa59b1e436e60d57b917e4e8483
-SHA256: c70f8caf97b2fb6d26a1d5c679d3517ba1ddafb77b767470e9b92dd7e32a7c64
+Filename: debs/com.shade.nougat_1.4.3_iphoneos-arm.deb
+Size: 795160
+MD5sum: c2e0a20de72417b87d6450be4ef9d9f7
+SHA256: 168f71687c4be8a687235bd91bc81deb1e384b2d6991e703928057b406a3968d
 Icon: https://nanoturtle1145.github.io/nougat-repo/CydiaIcon.png
 Depiction: https://nanoturtle1145.github.io/nougat-repo/depic/nougat.html
 
 Package: com.shade.nougat
 Name: Nougat
-Version: 1.4.2
+Version: 1.4.3
 Architecture: iphoneos-arm64
 Description: Android NC for iOS (iOS 15 port)
 Section: Tweaks
 Maintainer: Shade Zepheri <ziroalpha@gmail.com>
 Author: Shade Zepheri <ziroalpha@gmail.com>
 Depends: firmware (>= 15.0), preferenceloader, ws.hbang.common (>= 1.16), mobilesubstrate | ellekit
-Installed-Size: 6744
+Installed-Size: 6748
 Tag: compatible_min::ios15
-Filename: debs/com.shade.nougat_1.4.2_iphoneos-arm64.deb
-Size: 790806
-MD5sum: 128b87f2e0ba733b84072d314d7c07e4
-SHA256: ad4f7056b74f9fb3151c7b50fbd545cec311e166833fadf968b01317e1b359f5
+Filename: debs/com.shade.nougat_1.4.3_iphoneos-arm64.deb
+Size: 794846
+MD5sum: 77e016b300d0f8d4a0f05ee7cde02b5e
+SHA256: 40cffa939fe1e3ebd9dac2d9414901a7392d960b6f58d7601cf0d2715edac0a4
 Icon: https://nanoturtle1145.github.io/nougat-repo/CydiaIcon.png
 Depiction: https://nanoturtle1145.github.io/nougat-repo/depic/nougat.html

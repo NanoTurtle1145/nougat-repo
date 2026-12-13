@@ -6,10 +6,10 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Nougat (Android notification shade) for iOS 15
-Date: Sat, 12 Dec 2026 05:40:49 UTC
+Date: Sun, 13 Dec 2026 14:15:49 UTC
 MD5Sum:
- cfbe0c17eb44c6ef1e85246c80b51e64 1413 Packages
- cae018fb207aa05670dbe5b734b04196 565 Packages.gz
+ 2a4ffa0d076cb6b90d581cdcf5d45b1f 1413 Packages
+ 264d144ebbf9a6799535284d7349e612 564 Packages.gz
 SHA256:
- b117bf64dd942941bbce32b56dfd6b4defd2f5d5937ce6831cd3def1a44e4961 1413 Packages
- 986a59896114101fcaebc120927720869abc06aeed94f215ba1feca1b074b967 565 Packages.gz
+ c66b3e9141304b9c5f368b53f1a2577d6af115776c5539cd5f950e3622876c1d 1413 Packages
+ 3a023f31f67e15d8748ecdebd972000ab3385268d831c97fcb34c3c04ec43a1e 564 Packages.gz
